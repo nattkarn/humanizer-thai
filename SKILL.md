@@ -1,12 +1,12 @@
 ---
 name: humanizer-thai
 description: |
-  Use when editing Thai or mixed Thai-English documents, reports, proposals,
-  manuals, or formal prose that sounds formulaic, inflated, repetitive, or
-  overly conversational. ใช้เกลาเอกสารภาษาไทยให้เป็นธรรมชาติและไม่มีคำลงท้ายแบบบทสนทนา
+  Edit Thai or mixed Thai-English reports, proposals, manuals, and official
+  documents for clear, natural prose. ใช้เกลาเอกสารภาษาไทย ปรับรายงานเป็นภาษาราชการ
+  และจัดคำศัพท์เทคนิค คำทับศัพท์ คำย่อ และคำอังกฤษในวงเล็บให้สม่ำเสมอ
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   upstream-version: "3.1.0"
   upstream-repository: "https://github.com/blader/humanizer"
   upstream-commit: "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0"
@@ -21,6 +21,8 @@ Rewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what i
 This fork uses [blader/humanizer 3.1.0](https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/SKILL.md) as its base. The original rules and examples below are retained under the [MIT license](LICENSE).
 
 For Thai or mixed Thai-English text, read [references/thai.md](references/thai.md) before applying the workflow below. Default to document-ready prose with no conversational sentence-ending particles or assistant framing. Return only the final revised document unless the user asks for analysis or comparison. The Thai reference governs language-specific conflicts and the default pasted-text output; the original factual-preservation and protected-content rules still apply. Follow the user's explicit task instructions.
+
+For Thai government reports, official correspondence, or requests for ภาษาราชการ, apply the official register and terminology guidance in the Thai reference. Follow the user's glossary. At first use, pair important Thai terms with their English equivalents and any abbreviations used later. Keep proposals, requirements, and confirmed facts distinct. For other genres, match the requested register.
 
 For English-only prose, use the original guidance below. These are editing heuristics, not proof of AI authorship.
 
